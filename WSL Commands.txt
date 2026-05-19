@@ -1,0 +1,6 @@
+
+
+cd "/mnt/d/Streaming _Project_Ofer"
+pwd
+
+
